@@ -104,6 +104,8 @@ docker run -p 8000:8000 finbase
 See `backend/.env.example`. Never commit `.env`.
 
 ## Deployment (Render)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Aryan-Chaudhary-01/finbase-customer-support-assistant)
+
 1. Push this repository to GitHub.
 2. On render.com choose **New → Blueprint** and select the repository (`render.yaml` is read automatically).
 3. Enter `LLM_API_KEY` (from Google AI Studio), or leave it empty.

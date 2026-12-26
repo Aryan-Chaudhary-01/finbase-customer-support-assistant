@@ -1,0 +1,32 @@
+name: build-and-test
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image (downloads the model and builds the index)
+        run: docker build -t finbase .
+      - name: Start with a free-tier memory limit
+        run: |
+          docker run -d --name app --memory 512m -p 8000:8000 finbase
+          for i in $(seq 1 60); do curl -fs http://localhost:8000/api/health && break; sleep 2; done
+      - name: Ask a real question and load the UI
+        run: |
+          curl -fs http://localhost:8000/ | grep -q "FinBase Support Assistant"
+          curl -fs http://localhost:8000/api/chat -H "Content-Type: application/json" \
+            -d '{"question":"What is the foreclosure charge for a personal loan?"}' | tee reply.json
+          grep -q '"grounded":true' reply.json
+      - name: Run tests
+        run: |
+          docker cp tests app:/app/tests
+          docker cp pytest.ini app:/app/pytest.ini
+          docker exec -w /app app python -m pytest -q -p no:cacheprovider
+      - name: Show logs on failure
+        if: failure()
+        run: docker logs app
