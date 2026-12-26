@@ -1,0 +1,481 @@
+[
+ {
+  "type": "factual",
+  "question": "What is the minimum FD deposit?",
+  "expected_answer": "₹1,000",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "Section 1 ",
+  "must_contain": [
+   "₹1,000"
+  ],
+  "evidence": [
+   "minimum deposit of ₹1,000",
+   "n1,000; Liquidity",
+   "Min Investment: ₹1,000"
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "What rate does a senior citizen get on a fixed deposit of 3 years to 5 years?",
+  "expected_answer": "7.50% p.a.",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "Section 1 ",
+  "must_contain": [
+   "7.50%"
+  ],
+  "evidence": [
+   "Senior Citizen Rate (60+ yrs): 7.50%"
+  ]
+ },
+ {
+  "type": "conditional",
+  "question": "What happens if I close my fixed deposit within 7 days of booking?",
+  "expected_answer": "Zero interest",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "Section 2",
+  "must_contain": [
+   "zero interest"
+  ],
+  "evidence": [
+   "within 7 days",
+   "zero interest"
+  ]
+ },
+ {
+  "type": "conditional",
+  "question": "Above what yearly interest is TDS deducted for a senior citizen?",
+  "expected_answer": "₹50,000",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "Section 3",
+  "must_contain": [
+   "₹50,000"
+  ],
+  "evidence": [
+   "₹50,000 for senior citizens"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "What is the lowest amount I can use to buy digital gold?",
+  "expected_answer": "₹10",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "Section 5",
+  "must_contain": [
+   "₹10"
+  ],
+  "evidence": [
+   "as low as ₹10.",
+   "from as low as ₹10"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "Can I trade Bitcoin on FinBase?",
+  "expected_answer": "No",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "Section 22",
+  "must_contain": [
+   "not"
+  ],
+  "evidence": [
+   "cryptocurrency"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "How long does UPI auto-reversal take?",
+  "expected_answer": "T+2 business days",
+  "expected_source": "sample_2.pdf",
+  "expected_section": "Section 2",
+  "must_contain": [
+   "T+2"
+  ],
+  "evidence": [
+   "T+2 business days"
+  ]
+ },
+ {
+  "type": "paraphrased",
+  "question": "If a payment failed but money left my account, how soon do I get it back?",
+  "expected_answer": "T+2 business days",
+  "expected_source": "sample_2.pdf",
+  "expected_section": "Section 2",
+  "must_contain": [
+   "T+2"
+  ],
+  "evidence": [
+   "T+2 business days"
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "What compensation do I get if a failed transaction refund is late?",
+  "expected_answer": "₹100 per day",
+  "expected_source": "sample_2.pdf",
+  "expected_section": "Section 2",
+  "must_contain": [
+   "₹100"
+  ],
+  "evidence": [
+   "₹100 per calendar day",
+   "₹100 per day"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "How many outbound UPI payments can I make in 24 hours?",
+  "expected_answer": "20",
+  "expected_source": "sample_2.pdf",
+  "expected_section": "Section 1 ",
+  "must_contain": [
+   "20"
+  ],
+  "evidence": [
+   "20 outbound"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "How many days do I have to report a wrong merchant debit?",
+  "expected_answer": "3 calendar days",
+  "expected_source": "sample_2.pdf",
+  "expected_section": "Section 3",
+  "must_contain": [
+   "3"
+  ],
+  "evidence": [
+   "within 3 calendar days"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "What does UPI response code U69 mean?",
+  "expected_answer": "NPCI / network timeout",
+  "expected_source": "sample_2.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "timeout"
+  ],
+  "evidence": [
+   "U69"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "What is the cashback on the Neo credit card?",
+  "expected_answer": "1.0% on eligible retail transactions",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "Section 1.1",
+  "must_contain": [
+   "1.0%"
+  ],
+  "evidence": [
+   "1.0% unlimited cashback"
+  ]
+ },
+ {
+  "type": "conditional",
+  "question": "How can the Luxe card annual fee be waived?",
+  "expected_answer": "Spend above ₹1,20,000 in a year",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "Section 1.2",
+  "must_contain": [
+   "1,20,000"
+  ],
+  "evidence": [
+   "exceeds ₹1,20,000",
+   "spends exceed ₹1,20,000",
+   "Waived at ₹1.2L"
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "What interest is charged on an unpaid credit card balance?",
+  "expected_answer": "3.49% per month",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "Section 3.3",
+  "must_contain": [
+   "3.49%"
+  ],
+  "evidence": [
+   "3.49% per month"
+  ]
+ },
+ {
+  "type": "multi-condition",
+  "question": "How is the minimum amount due calculated?",
+  "expected_answer": "5% of outstanding or ₹250, whichever is higher",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "Section 3.2",
+  "must_contain": [
+   "5%",
+   "₹250"
+  ],
+  "evidence": [
+   "5% of the total outstanding",
+   "5% of total outstanding"
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "What is the late payment fee if my card balance is above ₹10,000?",
+  "expected_answer": "₹1,000 + GST",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "Section 21",
+  "must_contain": [
+   "₹1,000"
+  ],
+  "evidence": [
+   "Late Payment Fee (> ₹10,000)"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "Is the FinBase savings account zero balance?",
+  "expected_answer": "Yes, no minimum balance",
+  "expected_source": "sample_4.pdf",
+  "expected_section": "Section 1 ",
+  "must_contain": [
+   "zero"
+  ],
+  "evidence": [
+   "zero-balance",
+   "Zero Minimum Balance"
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "What is the savings interest rate for balances up to ₹1,00,000?",
+  "expected_answer": "3.50% p.a.",
+  "expected_source": "sample_4.pdf",
+  "expected_section": "Section 2",
+  "must_contain": [
+   "3.50%"
+  ],
+  "evidence": [
+   "Up to ₹1,00,000",
+   "first ₹1,00,000 earns 3.50%"
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "What do ATM withdrawals cost after the free limit?",
+  "expected_answer": "₹21 + GST",
+  "expected_source": "sample_4.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "₹21"
+  ],
+  "evidence": [
+   "₹21"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "What is the daily IMPS limit?",
+  "expected_answer": "₹5,00,000",
+  "expected_source": "sample_4.pdf",
+  "expected_section": "Section 3",
+  "must_contain": [
+   "5,00,000"
+  ],
+  "evidence": [
+   "up to ₹5,00,000 per calendar day"
+  ]
+ },
+ {
+  "type": "conditional",
+  "question": "What is the personal loan foreclosure charge before 24 months?",
+  "expected_answer": "3% of outstanding principal",
+  "expected_source": "sample_5.pdf",
+  "expected_section": "Section 6.2",
+  "must_contain": [
+   "3%"
+  ],
+  "evidence": [
+   "3% of the outstanding",
+   "3.0% of outstanding"
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "What is the personal loan processing fee?",
+  "expected_answer": "1.5%, min ₹1,000, max ₹15,000, plus GST",
+  "expected_source": "sample_5.pdf",
+  "expected_section": "Section 4.2",
+  "must_contain": [
+   "1.5%",
+   "15,000"
+  ],
+  "evidence": [
+   "processing fee is 1.5%",
+   "Application Processing Fee"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "What credit score do I need for a personal loan?",
+  "expected_answer": "720",
+  "expected_source": "sample_5.pdf",
+  "expected_section": "Section 2.3",
+  "must_contain": [
+   "720"
+  ],
+  "evidence": [
+   "720"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "What is the largest personal loan I can take?",
+  "expected_answer": "₹15,00,000",
+  "expected_source": "sample_5.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "15,00,000"
+  ],
+  "evidence": [
+   "₹15,00,000"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "Which documents are accepted for KYC?",
+  "expected_answer": "Aadhaar, PAN, Passport, Driving License, Voter ID",
+  "expected_source": "sample_6.pdf",
+  "expected_section": "Section 2",
+  "must_contain": [
+   "Aadhaar",
+   "Voter"
+  ],
+  "evidence": [
+   "Voter ID"
+  ]
+ },
+ {
+  "type": "multi-condition",
+  "question": "What do I need to keep ready for Video KYC?",
+  "expected_answer": "Original PAN, white paper and pen, camera and internet, GPS on",
+  "expected_source": "sample_6.pdf",
+  "expected_section": "Section 3",
+  "must_contain": [
+   "PAN",
+   "paper"
+  ],
+  "evidence": [
+   "blank white sheet"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "When does an account become dormant?",
+  "expected_answer": "After 24 months without transactions",
+  "expected_source": "sample_6.pdf",
+  "expected_section": "Section 4",
+  "must_contain": [
+   "24"
+  ],
+  "evidence": [
+   "becomes Dormant",
+   "transitions to Dormant"
+  ]
+ },
+ {
+  "type": "conditional",
+  "question": "What is my liability if I report fraud after 5 days?",
+  "expected_answer": "Capped at ₹5,000",
+  "expected_source": "sample_6.pdf",
+  "expected_section": "Section 5",
+  "must_contain": [
+   "₹5,000"
+  ],
+  "evidence": [
+   "capped at ₹5,000"
+  ]
+ },
+ {
+  "type": "paraphrased",
+  "question": "Which number should I call to report a scam on my account?",
+  "expected_answer": "1800-346-2273",
+  "expected_source": "sample_6.pdf",
+  "expected_section": "Section 6",
+  "must_contain": [
+   "1800"
+  ],
+  "evidence": [
+   "1800-346-2273"
+  ]
+ },
+ {
+  "type": "unanswerable",
+  "question": "Does FinBase offer a 30-year home loan?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the interest rate on a car loan?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "Can I open a public provident fund account with FinBase?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the price of FinBase shares today?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "Does FinBase sell health insurance policies?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the weather in Delhi today?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "What are the education loan eligibility criteria?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "Who is the CEO of FinBase?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ }
+]

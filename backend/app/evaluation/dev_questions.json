@@ -1,0 +1,330 @@
+[
+ {
+  "type": "a",
+  "question": "What is the maximum amount for one fixed deposit?",
+  "expected_answer": "",
+  "expected_source": "sample_1.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "50,00,000"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the SIP minimum?",
+  "expected_answer": "",
+  "expected_source": "sample_1.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "₹100"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "Can I get a loan against farmland?",
+  "expected_answer": "",
+  "expected_source": "sample_1.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "not"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the UPI daily limit?",
+  "expected_answer": "",
+  "expected_source": "sample_2.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "1,00,000"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "Can I cancel a completed UPI payment?",
+  "expected_answer": "",
+  "expected_source": "sample_2.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "irrevocable"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the foreign currency markup on the Luxe card?",
+  "expected_answer": "",
+  "expected_source": "sample_3.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "1.50%"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "How many lounge visits does the Luxe card include?",
+  "expected_answer": "",
+  "expected_source": "sample_3.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "4"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "When is savings account interest credited?",
+  "expected_answer": "",
+  "expected_source": "sample_4.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "March 31"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "How much does a physical debit card cost?",
+  "expected_answer": "",
+  "expected_source": "sample_4.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "₹199"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "When are EMIs debited?",
+  "expected_answer": "",
+  "expected_source": "sample_5.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "5th"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What happens if my EMI bounces?",
+  "expected_answer": "",
+  "expected_source": "sample_5.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "₹500"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What are the Video KYC timings?",
+  "expected_answer": "",
+  "expected_source": "sample_6.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "9:00 AM"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "How do I freeze all my cards?",
+  "expected_answer": "",
+  "expected_source": "sample_6.pdf",
+  "expected_section": null,
+  "must_contain": [
+   "Freeze All Cards"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "u",
+  "question": "Do you offer gold loans?",
+  "expected_answer": "",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "u",
+  "question": "What is the mortgage rate for buying a flat?",
+  "expected_answer": "",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "u",
+  "question": "Can I invest in US stocks?",
+  "expected_answer": "",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "u",
+  "question": "How do I file my income tax return?",
+  "expected_answer": "",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "u",
+  "question": "What is the two-wheeler loan tenure?",
+  "expected_answer": "",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "u",
+  "question": "Is there a student credit card?",
+  "expected_answer": "",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "u",
+  "question": "Tell me a joke about banks.",
+  "expected_answer": "",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the penalty for premature withdrawal of an FD?",
+  "expected_answer": "",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "1.00%"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the smallest amount I can book a fixed deposit with?",
+  "expected_answer": "",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "₹1,000"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the markup on foreign transactions for the Neo card?",
+  "expected_answer": "",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "3.50%"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the joining fee of the Metal card?",
+  "expected_answer": "",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "4,999"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the cash advance fee on credit cards?",
+  "expected_answer": "",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "2.5%"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the daily NEFT transfer limit?",
+  "expected_answer": "",
+  "expected_source": "sample_4.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "no upper limit"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "How many free withdrawals do I get at partner ATMs?",
+  "expected_answer": "",
+  "expected_source": "sample_4.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "5"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What is the bounce charge for a loan mandate?",
+  "expected_answer": "",
+  "expected_source": "sample_5.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "₹500"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "What APR applies for a CIBIL score of 790?",
+  "expected_answer": "",
+  "expected_source": "sample_5.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "10.49%"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "Which ID proofs can I submit for verification?",
+  "expected_answer": "",
+  "expected_source": "sample_6.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "Aadhaar",
+   "Voter"
+  ],
+  "evidence": []
+ },
+ {
+  "type": "a",
+  "question": "When is an account marked inactive?",
+  "expected_answer": "",
+  "expected_source": "sample_6.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "12"
+  ],
+  "evidence": []
+ }
+]

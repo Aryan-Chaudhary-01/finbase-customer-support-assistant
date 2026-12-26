@@ -1,0 +1,222 @@
+[
+ {
+  "type": "factual",
+  "question": "What is the FD rate for a tenure of 181 days to 364 days?",
+  "expected_answer": "6.25%",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "Section 1 ",
+  "must_contain": [
+   "6.25%"
+  ],
+  "evidence": [
+   "181 days to 364 days"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "What TDS rate applies if I have not linked my PAN?",
+  "expected_answer": "20%",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "Section 3",
+  "must_contain": [
+   "20%"
+  ],
+  "evidence": [
+   "deducted at 20%"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "How fast will mutual fund redemption money reach me?",
+  "expected_answer": "T+1 to T+3",
+  "expected_source": "sample_1.pdf",
+  "expected_section": "Section 4",
+  "must_contain": [
+   "T+1"
+  ],
+  "evidence": [
+   "T+1 to T+3"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "When will I get provisional credit for a merchant dispute?",
+  "expected_answer": "7 working days",
+  "expected_source": "sample_2.pdf",
+  "expected_section": "Section 3",
+  "must_contain": [
+   "7"
+  ],
+  "evidence": [
+   "within 7 working days",
+   "within 7 business days"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "Is there any charge on UPI payments?",
+  "expected_answer": "No",
+  "expected_source": "sample_2.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "no"
+  ],
+  "evidence": [
+   "not charge any fee",
+   "100% Free"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "Does the Neo card give lounge access?",
+  "expected_answer": "No",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "Section 1.1",
+  "must_contain": [
+   "no complimentary"
+  ],
+  "evidence": [
+   "No complimentary airport lounge"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "How often is my credit limit reviewed for enhancement?",
+  "expected_answer": "Every 6 months",
+  "expected_source": "sample_3.pdf",
+  "expected_section": "Section 2",
+  "must_contain": [
+   "6 months"
+  ],
+  "evidence": [
+   "every 6 months"
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "What is the price of a physical debit card?",
+  "expected_answer": "₹199 + GST",
+  "expected_source": "sample_4.pdf",
+  "expected_section": "",
+  "must_contain": [
+   "₹199"
+  ],
+  "evidence": [
+   "₹199"
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "Which interest rate applies above ₹10,00,000 in savings?",
+  "expected_answer": "7.00%",
+  "expected_source": "sample_4.pdf",
+  "expected_section": "Section 2",
+  "must_contain": [
+   "7.00%"
+  ],
+  "evidence": [
+   "7.00% p.a."
+  ]
+ },
+ {
+  "type": "numerical",
+  "question": "What is the minimum salary needed for a personal loan?",
+  "expected_answer": "₹25,000",
+  "expected_source": "sample_5.pdf",
+  "expected_section": "Section 2.2",
+  "must_contain": [
+   "25,000"
+  ],
+  "evidence": [
+   "₹25,000"
+  ]
+ },
+ {
+  "type": "conditional",
+  "question": "Can I part prepay my loan without a penalty?",
+  "expected_answer": "Up to 25% once a year after 6 EMIs",
+  "expected_source": "sample_5.pdf",
+  "expected_section": "Section 6.1",
+  "must_contain": [
+   "25%"
+  ],
+  "evidence": [
+   "up to 25%"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "How long does it take to get the NOC after closing a loan?",
+  "expected_answer": "3 business days",
+  "expected_source": "sample_5.pdf",
+  "expected_section": "Section 6.3",
+  "must_contain": [
+   "3 business days"
+  ],
+  "evidence": [
+   "within 3 business days"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "What is the monthly limit on a minimum KYC account?",
+  "expected_answer": "₹10,000",
+  "expected_source": "sample_6.pdf",
+  "expected_section": "Section 1 ",
+  "must_contain": [
+   "10,000"
+  ],
+  "evidence": [
+   "₹10,000"
+  ]
+ },
+ {
+  "type": "factual",
+  "question": "How do I wake up a dormant account?",
+  "expected_answer": "In-app re-KYC and video verification",
+  "expected_source": "sample_6.pdf",
+  "expected_section": "Section 4",
+  "must_contain": [
+   "video"
+  ],
+  "evidence": [
+   "re-KYC"
+  ]
+ },
+ {
+  "type": "unanswerable",
+  "question": "Can I get a locker at a FinBase branch?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the exchange rate for US dollars today?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "Does FinBase offer travel insurance?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ },
+ {
+  "type": "unanswerable",
+  "question": "What is the maximum tenure for a car loan?",
+  "expected_answer": "Abstain",
+  "expected_source": null,
+  "expected_section": null,
+  "must_contain": [],
+  "evidence": []
+ }
+]
