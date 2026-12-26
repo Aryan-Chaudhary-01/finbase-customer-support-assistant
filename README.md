@@ -2,7 +2,7 @@
 
 A Retrieval-Augmented Generation (RAG) assistant that answers customer questions from six FinBase policy documents, shows its sources, and says so when the documents don't contain the answer.
 
-**Live URL:** _add after deployment_ · **Demo video:** _add after recording_
+**Live URL:** https://finbase-support-assistant-qp45.onrender.com · **Demo video:** _add after recording_
 
 ## Problem statement
 Support answers about rates, fees and limits must come from company policy, not from a model's general knowledge. Every answer must be traceable, and unknown questions must not be guessed.
