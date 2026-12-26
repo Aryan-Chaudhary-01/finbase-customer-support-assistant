@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: finbase-support-assistant
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: LLM_API_KEY
+        sync: false
+      - key: LLM_MODEL
+        value: gemini-3.8-flash

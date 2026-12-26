@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><style>
+body{margin:0;padding:28px;width:1100px;font:15px system-ui,sans-serif;color:#14213d;background:#fff}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:14px;margin:22px 0 10px;color:#0b6e5f}
+.f{display:flex;gap:8px;align-items:stretch}.b{flex:1;border:1.5px solid #0b6e5f;border-radius:10px;padding:10px;background:#e6f4f1}
+.b b{display:block;margin-bottom:4px}.b span{font-size:12.5px;color:#3d475c}.a{align-self:center;color:#0b6e5f;font-size:20px}</style>
+<h1>FinBase Support Assistant: RAG architecture</h1>
+<h2>A. Ingestion (at build time, repeated only when documents or settings change)</h2>
+<div class="f">
+<div class="b"><b>6 policy PDFs</b><span>FD, UPI, cards, savings, loans, KYC</span></div><div class="a">→</div>
+<div class="b"><b>pdfplumber</b><span>text lines; tables rewritten as "column: value" rows</span></div><div class="a">→</div>
+<div class="b"><b>Cleaning</b><span>restore ₹, join wrapped lines, keep figures</span></div><div class="a">→</div>
+<div class="b"><b>Chunking</b><span>by section and FAQ; copied templates merged</span></div><div class="a">→</div>
+<div class="b"><b>MiniLM-L6-v2</b><span>ONNX Runtime, 384-d vectors</span></div><div class="a">→</div>
+<div class="b"><b>ChromaDB</b><span>persistent, cosine, with source / page / section</span></div></div>
+<h2>B. Question answering</h2>
+<div class="f">
+<div class="b"><b>React chat</b><span>question + conversation id</span></div><div class="a">→</div>
+<div class="b"><b>FastAPI</b><span>validate, resolve follow-up</span></div><div class="a">→</div>
+<div class="b"><b>Hybrid retrieval</b><span>vector + BM25, rank fusion, top 5</span></div><div class="a">→</div>
+<div class="b"><b>Relevance gate</b><span>similarity and keyword coverage; else abstain</span></div></div>
+<div class="f" style="margin-top:10px">
+<div class="b"><b>Gemini (grounded prompt)</b><span>used when an API key is set</span></div><div class="a">→</div>
+<div class="b"><b>Checks</b><span>every figure and citation must exist in context</span></div><div class="a">⇢</div>
+<div class="b"><b>Extractive fallback</b><span>no key, outage or failed check: quote the policy</span></div><div class="a">→</div>
+<div class="b"><b>Answer + sources</b><span>citations built by the backend from metadata</span></div></div>
